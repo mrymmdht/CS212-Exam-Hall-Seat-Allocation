@@ -20,10 +20,15 @@
 | Name | University ID | Responsibility |
 
 | [ Omar Abdul  ] | [200066912] | Stack.h |
+
 | [ Alzahraa Hamdy ] | [200087952] | Queue.h |
+
 | [ Sohaila Osama Gomma ] | [200068498] | LinkedList.h |
+
 | [ Mariam Medhat Abdellatif ] | [200079011] | BST.h , SeatSystem.h |
+
 | [ Malak Hany Mohammed ] | [200067169] | Algorithms.h, Validation.h |
+
 | [ Jana Mohamed Elsayed ] | [200066005] | Models.h , main.cpp |
 
 Practical section: [ crn:7237]
