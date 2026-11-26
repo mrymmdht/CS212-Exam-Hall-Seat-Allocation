@@ -26,4 +26,4 @@
 | [ Malak Hany Mohammed ] | [200067169] | Algorithms.h, Validation.h |
 | [ Jana Mohamed Elsayed ] | [200066005] | Models.h , main.cpp |
 
-Practical section: [section]
+Practical section: [ crn:7237]
