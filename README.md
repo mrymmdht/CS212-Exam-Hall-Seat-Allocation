@@ -19,7 +19,7 @@
 ## Team members
 | Name | University ID | Responsibility |
 
-| [ Omar Abdul  ] | [200066912] | Stack.h |
+| [  Jana Mohamed Elsayed   ] | [200066005] | Stack.h |
 
 | [ Alzahraa Hamdy ] | [200087952] | Queue.h |
 
@@ -29,6 +29,6 @@
 
 | [ Malak Hany Mohammed ] | [200067169] | Algorithms.h, Validation.h |
 
-| [ Jana Mohamed Elsayed ] | [200066005] | Models.h , main.cpp |
+| [ Omar Abdul ] | [200066912] | Models.h , main.cpp |
 
 Practical section: [ crn:7237]
